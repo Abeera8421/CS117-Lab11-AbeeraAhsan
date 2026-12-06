@@ -1,5 +1,5 @@
 
-# Storage Estimator - Local Version
+# Storage Estimator
 A Python program that calculates and estimates storage requirements.
 
 ## How to Run
