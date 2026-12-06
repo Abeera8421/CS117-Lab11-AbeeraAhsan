@@ -55,6 +55,7 @@ file_count = int(input("Enter number of files: "))
 average_size_mb = float(input("Enter average file size in MB: "))
 total_mb = file_count * average_size_mb
 print("Total storage in MB:", total_mb)
+print(f"Total storage in GB: {total_mb / 1024:.2f} GB")
 
 print("")
 
@@ -146,6 +147,8 @@ print("total_mb * 1024 = wrong Answer = ", total_gb)
 
 total_gb = total_mb / 1024 # Correct formula
 print("total_mb / 1024 = right Answer = ", total_gb)
+
+
 
 print("")
 
