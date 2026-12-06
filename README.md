@@ -1,5 +1,5 @@
 
-# Storage Estimator
+# Storage Estimator - Remote Version
 A Python program that calculates and estimates storage requirements.
 
 ## How to Run
